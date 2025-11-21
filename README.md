@@ -70,7 +70,15 @@ git clone <repository-url>
 cd nextjs-demo
 ```
 
-2. [Step 01](docs/step-01-setup-and-csr.md)から順番に学習を開始
+2. **デモアプリで動作を確認する（推奨）**
+```bash
+cd demo-app
+npm install
+npm run dev
+```
+ブラウザで http://localhost:3000 を開いて、実際のアプリを確認できます。
+
+3. [Step 01](docs/step-01-setup-and-csr.md)から順番に学習を開始
 
 ## 📖 各ステップの構成
 
